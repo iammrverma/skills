@@ -1,0 +1,21 @@
+{
+  "name": "iammrverma",
+  "owner": {
+    "name": "iammrverma"
+  },
+  "metadata": {
+    "description": "Claude Code plugins and skills by iammrverma."
+  },
+  "plugins": [
+    {
+      "name": "ui-refresh",
+      "source": {
+        "source": "github",
+        "repo": "iammrverma/ui-refresh"
+      },
+      "description": "Restyle an existing app's UI: preview your own screens in four styles, pick one, then apply it from tokens outwards.",
+      "version": "1.0.0",
+      "keywords": ["ui", "design", "restyle", "theme"]
+    }
+  ]
+}
